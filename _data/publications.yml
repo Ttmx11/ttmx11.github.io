@@ -1,4 +1,5 @@
 - id: vfm-depth
+  display_order: 20
   image: /images/publications/vfm-depth-figure2.png
   image_width: 2042
   image_height: 852
@@ -16,6 +17,7 @@
   summary_en: Harnessing vision foundation models and multi-source, multi-scale feature fusion for RGB-depth driving scene parsing.
   summary_zh: 利用视觉基础模型与多源多尺度特征融合，实现具有泛化能力的 RGB-深度驾驶场景解析。
 - id: lix
+  display_order: 10
   image: /images/publications/lix-framework.png
   image_width: 5694
   image_height: 3281
@@ -33,6 +35,7 @@
   summary_en: Transferring spatial geometric knowledge from a data-fusion teacher to a single-modal segmentation model through knowledge distillation.
   summary_zh: 通过知识蒸馏，将数据融合教师模型中的空间几何先验迁移至单模态语义分割模型。
 - id: udtiri
+  display_order: 30
   image: /images/publications/udtiri-overview.png
   image_width: 1020
   image_height: 282
@@ -48,6 +51,7 @@
   summary_en: An open-source benchmark suite and online evaluation platform for intelligent road inspection.
   summary_zh: 面向智能道路检测的开源基准套件与在线评测平台。
 - id: mulgeca
+  display_order: 20
   image: /images/publications/mulgeca-framework.png
   image_width: 1000
   image_height: 515
@@ -59,6 +63,7 @@
   summary_en: Scene-, region-, and instance-level geometric calibration for open-vocabulary segmentation.
   summary_zh: 面向开放词汇分割的场景、区域与实例三级几何校准。
 - id: tailorseg
+  display_order: 30
   image: /images/publications/tailorseg-framework.png
   image_width: 1200
   image_height: 470
@@ -70,6 +75,7 @@
   summary_en: Calibrating class frequency, target scale, and geometric boundaries for long-tailed and unseen categories.
   summary_zh: 联合校准类别频率、目标尺度与几何边界，改善长尾及未见类别的分割。
 - id: dsrs
+  display_order: 40
   image: /images/publications/dsrs-framework.png
   image_width: 2036
   image_height: 610
@@ -82,6 +88,7 @@
   summary_en: Driving scene reasoning segmentation with multimodal large language models and geometric features.
   summary_zh: 融合多模态大语言模型与几何特征的驾驶场景推理分割。
 - id: fastra
+  display_order: 10
   image: /images/publications/fastra-framework.png
   image_width: 1200
   image_height: 400
@@ -138,6 +145,7 @@
   summary_en: An edited volume on computer vision and deep learning for autonomous driving perception.
   summary_zh: 围绕自动驾驶感知中的计算机视觉与深度学习方法组织的编著书籍。
 - id: lr-cracknet
+  display_order: 40
   category: journal
   title: "Self-Derived Multimodal Knowledge Distillation for Real-Time Road Crack Detection"
   authors: "Nachuan Ma, Qiang Hu, Zhengfei Song, Sicen Guo, Rui Fan"
@@ -150,6 +158,7 @@
   summary_en: A teacher-student approach for efficient road crack detection using self-derived boundary information and multimodal knowledge distillation.
   summary_zh: 利用自生成边界信息与多模态知识蒸馏的教师与学生网络，实现高效道路裂缝检测。
 - id: odformer
+  display_order: 50
   category: journal
   title: "ODFormer: Semantic Fundus Image Segmentation Using Transformer for Optic Nerve Head Detection"
   authors: "Jiayi Wang, Yi-An Mao, Xiaoyu Ma, Sicen Guo, Yuting Shao, Xiao Lv, Wenting Han, Mark Christopher, Linda M. Zangwill, Yanlong Bi, Rui Fan"
